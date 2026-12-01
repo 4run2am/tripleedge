@@ -4,8 +4,8 @@
     "peak_price": null,
     "entry_price": null,
     "entry_date": null,
-    "last_action": "SELL",
-    "last_updated": "2026-11-24"
+    "last_action": "WAIT",
+    "last_updated": "2026-12-01"
   },
   "ugl": {
     "in_position": false,
@@ -13,6 +13,6 @@
     "entry_price": null,
     "entry_date": null,
     "last_action": "CASH",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-01"
   }
 }
